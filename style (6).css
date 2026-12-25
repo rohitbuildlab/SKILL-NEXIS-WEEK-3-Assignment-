@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 36px 32px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.7rem;
+    margin-bottom: 8px;
+    color: #0f172a;
+}
+
+.subtitle {
+    font-size: 0.95rem;
+    color: #475569;
+    margin-bottom: 24px;
+}
+
+.date-section {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 24px 18px;
+}
+
+.date-label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #1d4ed8;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.date-value {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0f172a;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-wrapper">
+        <div class="app-container">
+            <a class="back-link" href="../index.html">&larr; Back to Home</a>
+
+            <section class="weather-shell">
+                <header class="app-header">
+                    <h1>Weather App</h1>
+                    <p class="app-description">Check the current weather in your city</p>
+                </header>
+
+                <form id="weatherForm" class="search-form" novalidate>
+                    <label for="cityInput" class="sr-only">City name</label>
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Enter city name (e.g. London, Mumbai)"
+                        autocomplete="off"
+                    >
+                    <button type="submit" id="searchBtn">Search</button>
+                </form>
+
+                <!-- Loading and error feedback area -->
+                <p id="statusMessage" class="status-message hidden" aria-live="polite"></p>
+
+                <!-- Weather details card (hidden until a valid search completes) -->
+                <article id="weatherCard" class="weather-card hidden" aria-live="polite">
+                    <div class="card-top">
+                        <div>
+                            <h2 id="locationName" class="location-name">--</h2>
+                            <p id="weatherCondition" class="weather-condition">--</p>
+                        </div>
+                        <img
+                            id="weatherIcon"
+                            class="weather-icon hidden"
+                            src=""
+                            alt=""
+                        >
+                    </div>
+
+                    <div class="temperature-row">
+                        <span id="temperatureValue" class="temperature-value">--&deg;C</span>
+                    </div>
+
+                    <div class="details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label">Condition</span>
+                            <span id="conditionMain" class="detail-value">--</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Humidity</span>
+                            <span id="humidityValue" class="detail-value">--%</span>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <!-- Load local API key configuration first, then main app logic -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

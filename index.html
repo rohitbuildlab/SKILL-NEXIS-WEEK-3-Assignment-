@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <a class="back-link" href="../../index.html">&larr; Back to Home</a>
+
+        <section class="card">
+            <h1>Simple Calculator</h1>
+            <p class="subtitle">Enter two numbers and choose an arithmetic operation.</p>
+
+            <div class="input-group">
+                <label for="firstNumber">First Number:</label>
+                <input type="number" id="firstNumber" step="any" placeholder="Enter first number">
+            </div>
+
+            <div class="input-group">
+                <label for="secondNumber">Second Number:</label>
+                <input type="number" id="secondNumber" step="any" placeholder="Enter second number">
+            </div>
+
+            <div class="button-grid">
+                <button type="button" id="addBtn" aria-label="Add">+</button>
+                <button type="button" id="subtractBtn" aria-label="Subtract">-</button>
+                <button type="button" id="multiplyBtn" aria-label="Multiply">&times;</button>
+                <button type="button" id="divideBtn" aria-label="Divide">&divide;</button>
+            </div>
+
+            <div id="resultBox" class="result-box" aria-live="polite">
+                Result will appear here.
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

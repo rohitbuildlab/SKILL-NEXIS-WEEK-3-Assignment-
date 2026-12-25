@@ -1,0 +1,7 @@
+# Local configuration containing personal API key
+weather-app/config.js
+
+# OS generated files
+.DS_Store
+Thumbs.db
+README.md
